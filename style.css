@@ -1,0 +1,141 @@
+body {
+    background: #f4f5f7;
+    color: #212529;
+}
+
+
+/* LOGIN */
+
+.login {
+    min-height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    width: 400px;
+    border: none;
+    border-radius: 15px;
+}
+
+.login-card h2 {
+    color: #212529;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    box-shadow: 0 2px 8px #00000020;
+}
+
+
+/* BUSCADOR */
+
+.input-group-text {
+    background: white;
+}
+
+
+/* PELÍCULAS */
+
+.pelicula {
+    border: none;
+    overflow: hidden;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pelicula:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000018 !important;
+}
+
+.imagen-pelicula {
+    height: 280px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 700;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* BOTONES */
+
+.pelicula .btn {
+    margin-right: 4px;
+    margin-bottom: 4px;
+}
+
+
+/* MODALES */
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #eee;
+}
+
+.modal-footer {
+    border-top: 1px solid #eee;
+}
+
+.modal textarea {
+    resize: none;
+}
+
+
+/* DETALLES */
+
+#detalleImagen {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+}
+
+#detalleDescripcion {
+    line-height: 1.6;
+    color: #666;
+}
+
+
+/* SIN RESULTADOS */
+
+#sinResultados {
+    display: none;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+
+    .navbar .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navbar-brand {
+        margin-bottom: 5px;
+    }
+
+    .login-card {
+        width: 90%;
+    }
+
+    .imagen-pelicula {
+        height: 320px;
+    }
+
+}
